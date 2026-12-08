@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="164" viewBox="0 0 216 164" fill="none">
+  <defs>
+    <path id="cluster" d="M24 7h40l20 35-20 35H24L4 42Z M84 42h40l20 35-20 35H84L64 77 M144 77h40l20 35-20 35h-40l-20-35 M24 77 4 112l20 35h40l20-35"/>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <use href="#cluster" stroke="#71917a" opacity=".48" stroke-width="3.6"/>
+    <use href="#cluster" stroke="#f4fff1" opacity=".86" stroke-width="1.2"/>
+  </g>
+</svg>

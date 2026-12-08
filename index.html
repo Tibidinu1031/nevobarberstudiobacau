@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101815">
+  <meta name="description" content="Nevo Barber Studio din Bacău. Descoperă tunsorile, serviciile pentru barbă și tarifele, apoi alege o programare pe MERO.">
+  <title>Nevo Barber Studio | Frizerie în Bacău</title>
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/serif.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/photos/barbershop.jpg" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="studio.js" defer></script>
+<meta name="booking-api" content=""><script src="calendar.js" defer></script></head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="scissors" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17.5" r="3.1"/><circle cx="18" cy="17.5" r="3.1"/><path d="M8.2 15.3 20.5 2.8c.3 2-1.6 4.7-3.1 6.3L13 13.5m2.8 1.8L3.5 2.8c-.3 2 1.6 4.7 3.1 6.3l3.1 3.2"/></g></symbol>
+        <symbol id="tailor-shears" viewBox="0 0 88 50">
+      <g fill="#b68e59" stroke="#705336" stroke-width="1.2" stroke-linejoin="round">
+        <path d="M4 43Q19 27 42 21l17-7 3 3-17 10Q25 37 4 43Z"/>
+        <path d="M3 5Q25 9 44 20l18 13-3 3-19-11Q17 18 3 5Z"/>
+      </g>
+      <g fill="none" stroke="#a27c49" stroke-width="3.6" stroke-linecap="round">
+        <ellipse cx="67" cy="12" rx="10" ry="6.8" transform="rotate(-27 67 12)"/>
+        <ellipse cx="68" cy="38" rx="11" ry="7.5" transform="rotate(22 68 38)"/>
+        <path d="M77 40q4 4 8 2"/>
+      </g>
+      <path d="m10 9 29 13M12 38l22-11" fill="none" stroke="#f3ddb5" stroke-width="1"/>
+      <circle cx="43" cy="23" r="2.6" fill="#584734" stroke="#e9ce9d"/>
+    </symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M7.2 3.4 10 8l-2.1 2.2a15 15 0 0 0 5.9 5.9l2.2-2.1 4.6 2.8c.9.6.1 3.8-1.7 4.1-7.7.7-16.5-8.1-15.8-15.8.3-1.8 3.5-2.6 4.1-1.7Z"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="15" rx="1.5"/><path d="M7.5 3v5m9-5v5m-13 3h17M8 15h2m4 0h2"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M19.5 10c0 5-7.5 11-7.5 11s-7.5-6-7.5-11a7.5 7.5 0 0 1 15 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.8"/><path d="M12 6.6v5.7l3.8 2.2"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="m12 2.6 2.8 5.9 6.4 1-4.6 4.5 1.1 6.5-5.7-3-5.7 3 1.1-6.5-4.6-4.5 6.4-1Z"/></symbol>
+    <symbol id="whatsapp" viewBox="0 0 24 24"><path d="M3.3 20.7 4.5 16A9 9 0 1 1 8 19.5Z"/><path d="m8.3 7 1.4 2.8-1 1.1a7 7 0 0 0 3.9 3.8l1-1.1 2.9 1.4c-.5 3.6-5.1 1-7.1-.9-1.9-2-4.3-6.1-1.1-7.1Z" stroke-width="1.2"/></symbol>
+    <symbol id="facebook" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M14.4 22v-8.7h3l.5-3.4h-3.5v-2c0-1 .3-1.7 1.8-1.7h1.9V3.1c-.4 0-1.5-.1-2.8-.1-2.9 0-4.9 1.7-4.9 5v1.9H7.2v3.4h3.2V22Z"/></symbol>
+    <symbol id="tiktok" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M14 2h3c.3 2.4 1.7 4 4 4.5v3.2a8.6 8.6 0 0 1-4-1.6v7.1a6.6 6.6 0 1 1-6.7-6.6h.7v3.3a3.3 3.3 0 1 0 2.9 3.3Z"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+  </svg>
+  <a class="skip" href="#continut">Mergi la conținut</a>
+  <div class="intro" aria-hidden="true">
+    <span class="intro-name">Nevo Barber Studio</span><span class="pole"><i></i></span>
+  </div>
+  <header class="header" id="sus">
+    <div class="wrap head-inner">
+      <a class="brand" href="#sus" aria-label="Nevo Barber Studio, acasă">
+        <span class="brand-mark" aria-hidden="true"><svg><use href="#scissors"/></svg></span>
+        <span class="wordmark">NEVO<small>BARBER STUDIO</small></span>
+      </a>
+      <nav class="navigation" id="main-nav" aria-label="Navigare principală">
+        <a href="#servicii">Servicii</a><a href="#studio">Despre noi</a><a href="#galerie">Galerie</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="head-actions">
+        <a class="call-icon" href="tel:+40756024739" title="Sună-ne" aria-label="Sună-ne la 0756 024 739"><svg class="ico"><use href="#phone"/></svg></a>
+        <a class="btn brass nav-book" href="#programari"><svg class="ico"><use href="#calendar"/></svg>Programări</a>
+        <button class="menu-toggle" hidden aria-expanded="false" aria-controls="main-nav" aria-label="Deschide meniul"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="continut">
+    <section class="hero" aria-labelledby="titlu">
+      <div class="hero-media" aria-hidden="true"><img src="assets/photos/barbershop.jpg" alt="" fetchpriority="high" class="active"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow">NEVO BARBER STUDIO <i></i> BACĂU</div>
+          <h1 id="titlu">Frizerie clasică.<br><em>Stil de azi.</em></h1>
+          <p>De la tunsoarea la foarfecă la un fade precis, fiecare detaliu își are locul lui. Ia loc în scaunul nostru din Bacău.</p>
+          <div class="hero-actions"><a class="btn brass" href="#programari"><svg class="ico"><use href="#calendar"/></svg>Programează-te</a><a class="btn outline" href="#servicii">Vezi serviciile</a></div>
+        </div>
+        <div class="hero-foot"><a class="discover" href="#servicii"><span class="scroll-line"></span>Descoperă studioul</a>
+          <div class="slide-control" hidden aria-label="Fotografii de atmosferă"><span class="slide-name" aria-live="polite">Interior</span><span class="slide-divider"></span><button aria-pressed="true" aria-label="Fotografie cu interior de frizerie"></button><button aria-pressed="false" aria-label="Fotografie cu fotoliu vintage"></button><button aria-pressed="false" aria-label="Fotografie cu oglinzi de atelier"></button></div>
+        </div>
+      </div>
+    </section>
+    <div class="info-strip"><div class="wrap info-inner">
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=46.5758027,26.9153257" target="_blank" rel="noopener"><svg class="ico"><use href="#pin"/></svg><span><small>ADRESĂ</small><strong>Str. Ștefan cel Mare 7, Bacău</strong></span></a>
+      <a href="#orar"><svg class="ico"><use href="#clock"/></svg><span><small>PROGRAM</small><strong id="today-hours">Luni - sâmbătă</strong></span></a>
+      <a href="https://mero.ro/p/nevo-barber-studio" target="_blank" rel="noopener"><svg class="ico"><use href="#star"/></svg><span><small>EVALUĂRI MERO</small><strong>5,0 <span class="muted">/ 5</span> <span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span></strong></span></a>
+    </div></div>
+    <div class="section-seam" aria-hidden="true"><svg viewBox="0 0 88 50"><use href="#tailor-shears"/></svg></div>
+    <section class="section paper" id="servicii"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">MENIUL STUDIOULUI</div><h2>Servicii <em>&amp; tarife</em></h2></div>
+        <div class="filters" hidden aria-label="Filtrează serviciile"><button aria-pressed="true" data-filter="toate">Toate</button><button aria-pressed="false" data-filter="tuns">Tuns</button><button aria-pressed="false" data-filter="barba">Barbă</button><button aria-pressed="false" data-filter="culoare">Culoare</button></div>
+      </div>
+      <div class="services">
+        <details data-cat="tuns"><summary><span class="svc-title">Tuns clasic</span><span class="svc-time">30 min</span><span class="price">60 - 80 lei</span><span class="plus"></span></summary><div class="svc-detail">Tunsoare fără zero, cu spălat și styling. Stabilim împreună lungimea și forma care ți se potrivesc.</div></details>
+        <details data-cat="tuns"><summary><span class="svc-title">Tuns modern</span><span class="svc-time">35 - 45 min</span><span class="price">80 lei</span><span class="plus"></span></summary><div class="svc-detail">Zero fade cu trecere fină, spălat și styling. La final îți arătăm cum să îl aranjezi acasă.</div></details>
+        <details data-cat="tuns barba"><summary><span class="svc-title">Tuns și barbă</span><span class="svc-time">60 min</span><span class="price">100 - 120 lei</span><span class="plus"></span></summary><div class="svc-detail">Tunsoare, aranjat barbă, spălat și styling într-o singură vizită.</div></details>
+        <details data-cat="barba"><summary><span class="svc-title">Barbă și contur</span><span class="svc-time">30 min</span><span class="price">40 - 50 lei</span><span class="plus"></span></summary><div class="svc-detail">Ajustăm lungimea și definim conturul. Prețul variază în funcție de lungimea bărbii.</div></details>
+        <details data-cat="tuns"><summary><span class="svc-title">Tuns copii</span><span class="svc-time">30 min</span><span class="price">50 - 70 lei</span><span class="plus"></span></summary><div class="svc-detail">Pentru copii de la 4 ani. Alegem un tuns clasic, zero fade sau model, cu styling inclus.</div></details>
+        <details data-cat="barba culoare"><summary><span class="svc-title">Vopsit barbă</span><span class="svc-time">30 min</span><span class="price">50 lei</span><span class="plus"></span></summary><div class="svc-detail">Uniformizăm nuanța bărbii, apoi spălăm și aranjăm.</div></details>
+        <details data-cat="culoare"><summary><span class="svc-title">Vopsit capilar</span><span class="svc-time">30 min</span><span class="price">80 - 300 lei</span><span class="plus"></span></summary><div class="svc-detail">Culoare uniformă sau acoperirea firelor albe, cu spălat și styling. Tariful depinde de lungimea părului.</div></details>
+      </div>
+      <p class="service-note">Poți verifica tariful și disponibilitatea la rezervarea pe <a href="https://mero.ro/p/nevo-barber-studio" target="_blank" rel="noopener">MERO</a>.</p>
+    </div></section>
+    <div class="section-seam" aria-hidden="true"><svg viewBox="0 0 88 50"><use href="#tailor-shears"/></svg></div>
+    <section class="section story" id="studio"><div class="wrap story-grid">
+      <figure class="story-pic"><img src="assets/photos/interior.jpg" width="1920" height="1280" loading="lazy" alt="Fotoliu de frizerie vintage cu piele neagră și detalii de alamă"><figcaption>Fotoliu vintage</figcaption></figure>
+      <div><div class="eyebrow">DESPRE NOI</div><h2>Ia loc <em>în scaun.</em></h2>
+        <p>Pe Ștefan cel Mare 7, începem tunsoarea cu o conversație. Cum îți porți părul? Cât timp ai dimineața să îl aranjezi? De aici alegem forma, lungimea și finisajul.</p>
+        <details class="story-detail"><summary>Ce include o tunsoare?<span class="plus"></span></summary><p>Spălat înainte de tuns, styling și sfaturi pentru acasă. Între timp, cafeaua sau apa sunt din partea studioului.</p></details>
+        <a class="text-link" href="#galerie">Descoperă galeria</a>
+      </div>
+    </div></section>
+    <div class="section-seam" aria-hidden="true"><svg viewBox="0 0 88 50"><use href="#tailor-shears"/></svg></div>
+    <section class="section paper gallery" id="galerie"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">GALERIE DE INSPIRAȚIE</div><h2>Arta <em>detaliului.</em></h2></div><p>O selecție de fotografii despre gesturile și instrumentele meseriei.</p></div>
+<div class="projector"><div class="film-window"><div class="gallery-grid"><a class="gallery-photo" href="assets/photos/haircut.jpg"><img loading="lazy" src="assets/photos/haircut.jpg" alt="Tunsul la foarfecă"><span class="photo-caption">Tunsul la foarfecă<svg class="ico"><use href="#expand"/></svg></span></a><a class="gallery-photo" href="assets/photos/razor.jpg"><img loading="lazy" src="assets/photos/razor.jpg" alt="Linia briciului"><span class="photo-caption">Linia briciului<svg class="ico"><use href="#expand"/></svg></span></a><a class="gallery-photo" href="assets/photos/tools.jpg"><img loading="lazy" src="assets/photos/tools.jpg" alt="Trusa frizerului"><span class="photo-caption">Trusa frizerului<svg class="ico"><use href="#expand"/></svg></span></a><a class="gallery-photo" href="assets/photos/frame-1805600.jpg"><img loading="lazy" src="assets/photos/frame-1805600.jpg" alt="Lucrul cu pieptenele"><span class="photo-caption">Lucrul cu pieptenele<svg class="ico"><use href="#expand"/></svg></span></a><a class="gallery-photo" href="assets/photos/frame-1813272.jpg"><img loading="lazy" src="assets/photos/frame-1813272.jpg" alt="Atmosferă de atelier"><span class="photo-caption">Atmosferă de atelier<svg class="ico"><use href="#expand"/></svg></span></a><a class="gallery-photo" href="assets/photos/frame-3998414.jpg"><img loading="lazy" src="assets/photos/frame-3998414.jpg" alt="Forma bărbii"><span class="photo-caption">Forma bărbii<svg class="ico"><use href="#expand"/></svg></span></a><a class="gallery-photo" href="assets/photos/frame-3998421.jpg"><img loading="lazy" src="assets/photos/frame-3998421.jpg" alt="Bărbieritul"><span class="photo-caption">Bărbieritul<svg class="ico"><use href="#expand"/></svg></span></a><a class="gallery-photo" href="assets/photos/barbershop.jpg"><img loading="lazy" src="assets/photos/barbershop.jpg" alt="Lumina de seară"><span class="photo-caption">Lumina de seară<svg class="ico"><use href="#expand"/></svg></span></a><a class="gallery-photo" href="assets/photos/interior.jpg"><img loading="lazy" src="assets/photos/interior.jpg" alt="Fotoliul vintage"><span class="photo-caption">Fotoliul vintage<svg class="ico"><use href="#expand"/></svg></span></a><a class="gallery-photo" href="assets/photos/atelier.jpg"><img loading="lazy" src="assets/photos/atelier.jpg" alt="Oglinzile frizeriei"><span class="photo-caption">Oglinzile frizeriei<svg class="ico"><use href="#expand"/></svg></span></a></div></div><div class="transport" hidden><output id="frame-count">CADRU 01 / 10</output><div><button id="prev-frame" aria-label="Cadru anterior">◀</button><button id="play-film">Redare</button><button id="next-frame" aria-label="Cadru următor">▶</button></div></div></div>
+    </div></section>
+    <div class="section-seam" aria-hidden="true"><svg viewBox="0 0 88 50"><use href="#tailor-shears"/></svg></div>
+    <section class="booking" id="programari"><div class="wrap booking-inner">
+<div class="book-lead"><div class="eyebrow">PROGRAMĂRI</div><h2>Alege <em>când vii.</em></h2><p>Alege serviciul, ziua și ora, apoi lasă datele de contact. Studioul verifică cererea și te contactează pentru confirmare.</p><a class="text-link" href="https://mero.ro/p/nevo-barber-studio" target="_blank" rel="noopener">Vezi disponibilitatea live pe MERO</a></div>
+<form id="request-booking"><label>Serviciu<select name="service" required><option>Tuns clasic</option><option>Tuns modern</option><option>Tuns și barbă</option><option>Barbă și contur</option><option>Tuns copii</option><option>Vopsit barbă</option><option>Vopsit capilar</option></select></label><div id="selection" hidden><span></span><button type="button" id="step-back">Înapoi</button></div><div class="calendar"><div class="month"><button type="button" id="back-month" aria-label="Luna anterioară">&lt;</button><strong id="month-label"></strong><button type="button" id="next-month" aria-label="Luna următoare">&gt;</button></div><div class="days" id="days"></div></div><fieldset hidden><legend>Ora programării</legend><div id="times"></div></fieldset><label hidden>Nume și prenume<input name="client" autocomplete="name" required maxlength="80"></label><label hidden>Telefon<input name="phone" type="tel" autocomplete="tel" pattern="[+0-9\s]{7,20}" required></label><button class="btn brass" id="book-submit" hidden disabled>Solicită programarea</button><output id="booking-status" aria-live="polite"></output></form>
+    </div></section>
+    <div class="section-seam" aria-hidden="true"><svg viewBox="0 0 88 50"><use href="#tailor-shears"/></svg></div>
+    <footer id="contact"><div class="wrap">
+      <div class="contact-grid"><div><div class="eyebrow">CONTACT</div><h2>Ne găsești <em>în Bacău.</em></h2><address>Strada Ștefan cel Mare 7, Bacău</address><a class="text-link" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=46.5758027,26.9153257"><svg class="ico"><use href="#pin"/></svg> Deschide traseul</a></div>
+        <div id="orar"><h3>Program</h3><dl><div><dt>Luni - miercuri</dt><dd>10:00 - 19:00</dd></div><div><dt>Joi - vineri</dt><dd>09:00 - 19:00</dd></div><div><dt>Sâmbătă</dt><dd>09:00 - 17:00</dd></div><div><dt>Duminică</dt><dd>Închis</dd></div></dl></div>
+        <div class="contact-links"><h3>În legătură</h3><a href="tel:+40756024739"><svg class="ico"><use href="#phone"/></svg>0756 024 739</a><a href="https://wa.me/40756024739" target="_blank" rel="noopener"><svg class="ico"><use href="#whatsapp"/></svg>WhatsApp</a><a href="https://www.facebook.com/p/NEV%C3%92-Barber-Studio-61590650333992/" target="_blank" rel="noopener"><svg class="ico"><use href="#facebook"/></svg>Facebook</a><a href="https://www.tiktok.com/@nevo.barber.studio01" target="_blank" rel="noopener"><svg class="ico"><use href="#tiktok"/></svg>TikTok</a></div>
+      </div><iframe class="contact-map" title="Google Maps cu pin pentru Nevo Barber Studio, Bacău" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=46.5758027%2C26.9153257&amp;z=17&amp;output=embed"></iframe><div class="footer-end"><span>Nevo Barber Studio <i></i> Bacău, România</span><a href="#sus">Înapoi sus</a></div>
+    </div></footer>
+  </main>
+  <dialog class="lightbox" aria-labelledby="lb-caption"><div class="lb-top"><span id="lb-caption"></span><button class="lb-close" aria-label="Închide galeria"><svg class="ico"><use href="#close"/></svg></button></div><img class="lb-image" alt=""><div class="lb-bottom"><button class="lb-prev">Înapoi</button><span class="lb-count" aria-live="polite"></span><button class="lb-next">Înainte</button></div></dialog>
+</body>
+</html>
