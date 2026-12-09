@@ -271,3 +271,32 @@ body.modal-open{overflow:hidden}
 .section-seam{position:relative;z-index:2;height:0;display:grid;place-items:center;pointer-events:none}
 .section-seam::before{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(to right,#a3906780 calc(50% - 23px),transparent calc(50% - 23px),transparent calc(50% + 23px),#a3906780 calc(50% + 23px))}
 .section-seam svg{position:absolute;left:50%;top:0;width:58px;height:34px;transform:translate(-50%,-50%) rotate(-90deg)}
+
+.transport-icon{width:16px;height:16px;fill:currentColor;vertical-align:middle}
+@media(max-width:950px){
+  .story-grid>*,.booking-inner>*,.services details{min-width:0}
+  .hero-actions,.hero-foot{flex-wrap:wrap}
+  .head-actions .call-icon,.head-actions .menu-toggle{min-width:44px;min-height:44px}
+  .filters button,.transport button,.month button,#times button{min-height:44px}
+  .contact-links a{min-height:44px}
+}
+@media(max-width:760px){
+  .hero-inner{min-height:clamp(420px,68svh,550px);padding-block:52px 80px}
+  .enhanced .navigation{width:100%;left:0;padding:10px 12px}
+  .calendar,.days,.services,.booking-inner,#request-booking{min-width:0}
+  .days{grid-template-columns:repeat(7,minmax(0,1fr))}
+  .days button{padding-inline:0;min-height:40px}
+  .slide-control button{width:32px;min-height:44px}
+}
+@media(max-width:500px){
+  .transport button{min-width:44px}
+  .services summary{column-gap:8px}
+  .hero-foot .discover{letter-spacing:.04em}
+  .filters{max-width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%}
+  .filters button{padding-inline:4px}
+}
+@media(max-height:500px) and (orientation:landscape){
+  .hero-inner{min-height:330px;padding-block:30px 60px}
+  h1{font-size:clamp(3rem,8vw,4.3rem);margin-block:14px}
+  .hero-foot{bottom:7px}.hero-actions{margin-top:14px}
+}
