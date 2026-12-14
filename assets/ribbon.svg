@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 260" preserveAspectRatio="none">
+<defs>
+<linearGradient id="light">
+<stop stop-color="#529cff"/><stop offset=".18" stop-color="#6482ea" stop-opacity=".5"/>
+<stop offset=".4" stop-color="#44d5ff"/><stop offset=".58" stop-color="#4476f8" stop-opacity=".4"/>
+<stop offset=".81" stop-color="#8e90ff"/><stop offset="1" stop-color="#53caff"/>
+</linearGradient>
+</defs>
+<g fill="none" stroke="url(#light)" stroke-width=".85">
+<path opacity="0.38" d="M0 23 C280 282 364 28 706 160 S1220 304 1500 20"/>
+<path opacity="0.37" d="M0 29 C280 277 364 36 706 163 S1220 292 1500 27"/>
+<path opacity="0.36" d="M0 35 C280 272 364 44 706 166 S1220 280 1500 34"/>
+<path opacity="0.34" d="M0 41 C280 267 364 52 706 169 S1220 268 1500 41"/>
+<path opacity="0.33" d="M0 47 C280 262 364 60 706 172 S1220 256 1500 48"/>
+<path opacity="0.32" d="M0 53 C280 257 364 68 706 175 S1220 244 1500 55"/>
+<path opacity="0.31" d="M0 59 C280 252 364 76 706 178 S1220 232 1500 62"/>
+<path opacity="0.30" d="M0 65 C280 247 364 84 706 181 S1220 220 1500 69"/>
+<path opacity="0.29" d="M0 71 C280 242 364 92 706 184 S1220 208 1500 76"/>
+<path opacity="0.27" d="M0 77 C280 237 364 100 706 187 S1220 196 1500 83"/>
+<path opacity="0.26" d="M0 83 C280 232 364 108 706 190 S1220 184 1500 90"/>
+<path opacity="0.25" d="M0 89 C280 227 364 116 706 193 S1220 172 1500 97"/>
+<path opacity="0.24" d="M0 95 C280 222 364 124 706 196 S1220 160 1500 104"/>
+<path opacity="0.23" d="M0 101 C280 217 364 132 706 199 S1220 148 1500 111"/>
+<path opacity="0.21" d="M0 107 C280 212 364 140 706 202 S1220 136 1500 118"/>
+<path opacity="0.20" d="M0 113 C280 207 364 148 706 205 S1220 124 1500 125"/>
+<path opacity="0.19" d="M0 119 C280 202 364 156 706 208 S1220 112 1500 132"/>
+<path opacity="0.18" d="M0 125 C280 197 364 164 706 211 S1220 100 1500 139"/>
+<path opacity="0.17" d="M0 131 C280 192 364 172 706 214 S1220 88 1500 146"/>
+<path opacity="0.16" d="M0 137 C280 187 364 180 706 217 S1220 76 1500 153"/>
+<path opacity="0.14" d="M0 143 C280 182 364 188 706 220 S1220 64 1500 160"/>
+<path opacity="0.13" d="M0 149 C280 177 364 196 706 223 S1220 52 1500 167"/>
+</g></svg>
